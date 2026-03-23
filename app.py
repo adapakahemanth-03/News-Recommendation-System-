@@ -10,7 +10,8 @@ st.set_page_config(
     layout="centered",
     initial_sidebar_state="collapsed"
 )
-
+st.sidebar.header("User Guide")
+st.sidebar.write("Customize your news feed by rating articles🌟📰")
 # --- Config ---
 DATA_FILE_PATH = "./news.csv"
 NUM_NEWS_TO_RATE = 5
