@@ -10,6 +10,8 @@ st.set_page_config(
     layout="centered",
     initial_sidebar_state="collapsed"
 )
+st.title("Welcome to NewsSphere!")
+st.write("🌍 Your Personalized News Journey Starts Here 🚀")
 
 # --- Config ---
 DATA_FILE_PATH = "./news.csv"
