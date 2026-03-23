@@ -10,6 +10,8 @@ st.set_page_config(
     layout="centered",
     initial_sidebar_state="collapsed"
 )
+st.title("🌍 NewsSphere")
+search_query = st.text_input("Search news")
 
 # --- Config ---
 DATA_FILE_PATH = "./news.csv"
